@@ -14,7 +14,7 @@ import {
 
 // ===== CONFIG =====
 const RPC_URL = "https://testnet-rpc.monad.xyz";
-const CONTRACT_ADDRESS = "0x355b8E1e639Dc584405491c0D1b159a24aeA6Ea4";
+const CONTRACT_ADDRESS = "0x355b8E1e639Dc584405491c0D1b159xxxxxxxx";
 
 const ABI = [
   "function verifyProduct(string) view returns (bool,string,string,string)",
